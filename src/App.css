@@ -1,0 +1,44 @@
+/* стили для формы */
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.myForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  width: 320px;
+}
+.myForm input {
+  padding: 20px 0;
+  font-size: 2rem;
+  text-align: center;
+  border: none;
+  outline: none;
+  background: #fff;
+  color: #34495e;
+  font-family: inherit;
+  letter-spacing: 3px;
+  border-radius: 3px 3px 0 0;
+}
+.myForm .rgb-result {
+  padding: 20px 0;
+  font-size: 1.5rem;
+  text-align: center;
+  border: none;
+  background: #22313f;
+  color: #fff;
+  border-radius: 0 0 3px 3px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+.my-form input::placeholder {
+  color: #34495e;
+  opacity: 1;
+  font-size: 2rem;
+  letter-spacing: 3px;
+}
